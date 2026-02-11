@@ -39,7 +39,7 @@ section.main-content-area { /*declaration for a section tag whose class is "main
     flex-direction: column;
     justify-content: space-between;
 
-    nav {
+    nav.secondary {
         min-height: 20px;
         border: 1px dotted red;
         text-align: right;
@@ -88,7 +88,22 @@ section.main-content-area { /*declaration for a section tag whose class is "main
             }
 
             nav {
-                min-height: 60%;
+                /*min-height: 60%;*/
+                a {
+                    display: block;
+                    text-decoration: none;
+
+                    &:hover {
+                        background-color: black;
+                        color: white;
+                    }
+                }
+            }
+
+            .links {
+                display: flex;
+                flex-direction: column-reverse;
+                align-items: center;
             }
         }
 
