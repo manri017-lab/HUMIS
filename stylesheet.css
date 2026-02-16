@@ -71,30 +71,29 @@ section.main-content-area { /*declaration for a section tag whose class is "main
         border-radius: 10px;
         min-height: 400px;
         display: flex;
+        justify-content: space-between;
 
-        > * {
-            border: 1px solid black;
-            margin: 10px;
-        }
+
 
         .left-side {
-            width: 40%;
+            width: 30%;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
 
-            > * {
-                border: 3px solid black;
-            }
-
             nav {
                 /*min-height: 60%;*/
                 a {
+                    color: black;
                     display: block;
                     text-decoration: none;
+                    border-bottom: 2px solid #60663e;
+                    padding: 8px 0 8px 10px;
+                    text-transform: uppercase;
+                    font-size: 11px;
 
                     &:hover {
-                        background-color: black;
+                        background-color: #60663e;
                         color: white;
                     }
                 }
@@ -108,12 +107,13 @@ section.main-content-area { /*declaration for a section tag whose class is "main
         }
 
         .right-side {
-            width: 60%;
+            width: 62%;
             background-color: white;
             padding: 10px;
 
             img{
-                margin-bottom: 10px;
+                width: 100%;
+                margin-bottom: 5px;
             }
 
             p{
