@@ -10,11 +10,6 @@ div#parent {
     background-color: white;
 }
 
-div#parent section {
-    /*height: 100px;*/
-    border: 1px solid black;
-}
-
 section.sub-head {
     background: url('files/histHomepic.jpg') top left no-repeat;
     height: 50px;
@@ -23,7 +18,7 @@ section.sub-head {
 section.footer {
     color: white;
     padding: 8px 0;
-    background-color: darkolivegreen;
+    background-color: #737b35;
     text-align: center;
     font-size: 9px;
 }
@@ -46,7 +41,6 @@ section.main-content-area { /*declaration for a section tag whose class is "main
 
     nav.secondary {
         min-height: 20px;
-        border: 1px dotted red;
         padding-right: 20px;
         font-size: 11px;
         display: flex;
@@ -60,7 +54,7 @@ section.main-content-area { /*declaration for a section tag whose class is "main
             text-decoration: none;
             text-transform: uppercase;
 
-            &:hover { /*pseudo-class declaration*/
+            &:hover {
                 text-decoration: underline;
             }
         }
@@ -74,7 +68,7 @@ section.main-content-area { /*declaration for a section tag whose class is "main
     }
 
     section.brown-box {
-        background-color: darkseagreen;
+        background-color: #ccceb4;
         padding: 20px;
         border-radius: 10px;
         min-height: 400px;
@@ -92,7 +86,6 @@ section.main-content-area { /*declaration for a section tag whose class is "main
             justify-content: space-between;
 
             nav {
-                /*min-height: 60%;*/
                 a {
                     color: black;
                     display: block;
@@ -138,6 +131,7 @@ section.main-content-area { /*declaration for a section tag whose class is "main
                     color: red;
                     text-decoration: none;
                     font-size: 9px;
+                    text-transform: uppercase;
 
                     &:hover{
                         text-decoration: underline;
